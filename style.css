@@ -1,0 +1,184 @@
+body {
+    background-color: hsla(217, 27%, 13%, 0.945);
+    color: white;
+      font-family: "Barlow", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+nav {
+    display: flex;
+    gap: 1300px;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+
+}
+
+.ing {
+    position: relative;
+}
+
+.acctext {
+    font-size: 40px;
+}
+
+.fylo {
+    background-image: url(images/bg-curvy-desktop.svg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position-y: 0rem;
+    width: 100%;
+
+}
+
+nav li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+
+}
+
+.header {
+    text-align: center;
+    margin-top: 70px;
+}
+
+.access {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 150px;
+    margin-top: 70px;
+}
+
+.rest {
+
+
+    background-color: hsl(218, 28%, 13%);
+
+}
+
+.realtime {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 150px;
+    padding: 5%;
+
+}
+
+.illustration {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 150px;
+}
+
+.productive {
+    margin-top: 100px;
+}
+
+.productive a {
+    color: hsl(176, 68%, 64%);
+    display: flex;
+    justify-content: baseline;
+}
+
+.testimonials {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 150px;
+    background-image: url(images/bg-quotes.png);
+    background-repeat: no-repeat;
+    background-position-x: 7.5rem;
+    background-position-y: 0rem;
+    padding-top: 2rem;
+}
+
+.test {
+    background-color: hsl(219, 30%, 18%);
+    padding: 2%;
+    margin-bottom: 5%;
+}
+
+.pict {
+    display: flex;
+    gap:10px;
+}
+
+.pict img {
+    width: 15%;
+    height: 15%;
+    border-radius: 100%;
+    margin-top: 7%;
+}
+
+.phone {
+    display: flex;
+
+}
+.email{
+    display: flex;
+    margin-top: 20px;
+}
+
+.form {
+    display: grid;
+    place-items: center;
+    text-align: center;
+    width: 50%;
+    height: 1rem;
+    padding-bottom: 5rem;
+
+    margin: auto;
+}
+
+.backcolor {
+    background-color: hsl(217, 28%, 15%);
+    padding: 5%;
+}
+
+.foot {
+    padding-top: 200px;
+    display: flex;
+    justify-content: space-around;
+    background-color: hsl(216, 53%, 9%);
+
+}
+
+footer ul {
+    list-style: none;
+
+}
+
+
+button {
+    padding: 16px 70px;
+    border-radius: 40px;
+    background-color: hsl(176, 68%, 64%);
+    color: white;
+    border: none;
+
+}
+
+input {
+    padding: 16px 100px;
+    border-radius: 40px;
+    border: none;
+    font-size: larger;
+    text-align: left;
+}
+.location{
+    display: flex;
+    gap:20px;
+}
+.location img{
+    margin-top: 20px;
+}
